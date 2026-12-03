@@ -1,0 +1,164 @@
+name: arcade_neurona_v2
+description: "neurona arena arcade game premium"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  # State Management
+  get: ^4.7.2
+  # Networking
+  dio: ^5.4.0
+  web_socket_channel: ^2.4.0
+
+
+  # Storage
+  shared_preferences: ^2.2.2
+  get_storage: ^2.1.1
+
+  # UI & Responsive
+  flutter_screenutil: ^5.9.0
+
+  # UI & Animations
+  lottie: ^3.1.0
+  flutter_svg: ^2.0.9
+  shimmer: ^3.0.0
+  google_fonts: ^6.2.1
+  animations: ^2.0.11
+  window_size:
+
+
+  #universal_html: ^1.3.0
+
+  # Hardware (ESP32 WebSocket)
+  # flutter_blue_plus: ^1.32.0
+
+
+
+
+  # Windows specific
+  window_manager: ^0.5.1
+  # Media & Utils
+  image_picker: ^1.0.7
+  file_picker: ^8.0.0+1
+  #  flutter_tts: ^4.2.5
+  flutter_tts: ^3.8.5
+  connectivity_plus: ^5.0.2
+  wifi_iot: ^0.3.17   # pour gérer la connexion WiFi programmatique
+  flutter_dropzone: ^4.0.1
+  path_provider: ^2.1.1
+  audioplayers: ^6.6.0
+
+
+  # Utils
+  intl: ^0.18.1
+  url_launcher: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    # Animations Lottie
+    - assets/lottie/splash1.json
+    - assets/lottie/victory1.json
+    - assets/lottie/botneurona1.json
+    - assets/lottie/botneurona2.json
+    - assets/lottie/buzzer_pulse1.json
+    - assets/lottie/animbrain1.json
+    - assets/lottie/animbrain2.json
+    - assets/lottie/particles00.json
+    - assets/lottie/pulse00.json
+    - assets/lottie/grid00.json
+    - assets/lottie/gears00.json
+    - assets/lottie/victory1.json
+    - assets/lottie/victory2.json
+    - assets/lottie/Lightbulb00.json
+    - assets/lottie/univers.json
+    - assets/lottie/hourglass1.json
+    - assets/lottie/qmark00.json
+    - assets/lottie/qmark01.json
+    - assets/lottie/qmark02.json
+    - assets/lottie/qmark03.json
+    #    - assets/lottie/round_transition.json
+    #    - assets/lottie/podium_winner.json
+    #    - assets/lottie/top5_medals.json
+    #    - assets/lottie/wrong_smoke.json
+    #
+    #    # Sounds
+    - assets/sounds/buzzer.mp3
+    - assets/sounds/buzzer2.mp3
+    - assets/sounds/buzzer3.mp3
+    #    - assets/sounds/correct.mp3
+    #    - assets/sounds/wrong.mp3
+    #    - assets/sounds/fanfare.mp3
+
+    # Icons
+  #    - assets/icons/logo.png
+  #    - assets/icons/logo.svg
+
+  fonts:
+    - family: Power Grotesk
+      fonts:
+        - asset: assets/fonts/PowerGrotesk-Regular.ttf
+        - asset: assets/fonts/PowerGrotesk-Black.ttf
+        - asset: assets/fonts/PowerGrotesk-BlackItalic.ttf
+        - asset: assets/fonts/PowerGrotesk-Bold.ttf
+        - asset: assets/fonts/PowerGrotesk-BoldItalic.ttf
+        - asset: assets/fonts/PowerGrotesk-Heavy.ttf
+        - asset: assets/fonts/PowerGrotesk-HeavyItalic.ttf
+        - asset: assets/fonts/PowerGrotesk-Light.ttf
+        - asset: assets/fonts/PowerGrotesk-LightItalic.ttf
+        - asset: assets/fonts/PowerGrotesk-Medium.ttf
+        - asset: assets/fonts/PowerGrotesk-MediumItalic.ttf
+        - asset: assets/fonts/PowerGrotesk-Regular.ttf
+        - asset: assets/fonts/PowerGrotesk-UltraBold.ttf
+        - asset: assets/fonts/PowerGrotesk-UltraBoldItalic.ttf
+        - asset: assets/fonts/PowerGrotesk-UltraLight.ttf
+        - asset: assets/fonts/PowerGrotesk-UltraLightItalic.ttf
+
+
+    - family: Power Grotesk Reg
+      fonts:
+        - asset: assets/fonts/PowerGrotesk-Regular.ttf
+
+    - family: Power Grotesk Bold
+      fonts:
+        - asset: assets/fonts/PowerGrotesk-Bold.ttf
+    - family: Montserrat
+      fonts:
+        - asset: assets/fonts/Montserrat-Regular.ttf
+        - asset: assets/fonts/Montserrat-Bold.ttf
+        - asset: assets/fonts/Montserrat-Medium.ttf
+    - family: Orbitron
+      fonts:
+        - asset: assets/fonts/Orbitron-Regular.ttf
+        - asset: assets/fonts/Orbitron-Black.ttf
+        - asset: assets/fonts/Orbitron-Bold.ttf
+
+    - family: BebasNeue
+      fonts:
+        - asset: assets/fonts/BebasNeue-Regular.ttf
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Black.ttf
+        - asset: assets/fonts/Poppins-Medium.ttf
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Bold.ttf
+
+    - family: InterTight
+      fonts:
+        - asset: assets/fonts/InterTight-Bold.ttf
+        - asset: assets/fonts/InterTight-Medium.ttf
+        - asset: assets/fonts/InterTight-Regular.ttf
